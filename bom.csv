@@ -1,0 +1,21 @@
+Item #,Part Name,Category,Qty,Unit Price (USD),Total Price (USD),Source / Store,Direct Purchase Link,Notes,Status
+1,3D-Printed Airframe (7 STEP Parts + Shipping to BD),Airframe,1,$45.00,$45.00,JLCPCB 3D Printing,https://jlc3dp.com/,Replace with exact JLCPCB cart + shipping quote,To Buy
+2,4.0mm x 1000mm Carbon Fiber Rods,Airframe,2,$8.75,$17.50,Daraz BD,https://rcshopbd.com,Main & rear wing spars (~1048 BDT each),To Buy
+3,EMAX XA2212 980KV Brushless Motor,Propulsion,1,$11.00,$11.00,RC Shop BD,https://www.rcshopbd.com/product/emax-xa2212-brushless-motor-980kv/,16x19mm rear mount pattern (~1299 BDT),To Buy
+4,Hobbywing Skywalker 40A V2 Brushless ESC,Propulsion,1,$17.50,$17.50,RC Cloud BD,https://rccloudbd.com/product/hobbywing-skywalker-40a-v2-brushless-esc,3-4S ESC with 5V/5A BEC (~2100 BDT),To Buy
+5,10x4.5 / 10x4.7 Pusher Propeller Pair,Propulsion,2,$1.50,$3.00,Electronics.Com.BD,https://electronics.com.bd/propeller-1045-props-10x4-5-cwccw-green-pair,Includes 3.0mm shaft reducer rings,To Buy
+6,SpeedyBee F405 WING MINI Flight Controller,Electronics,1,$50.50,$50.50,RoboHub BD,https://robohub.com.bd/product/speedybee-f405-wing-mini-fixed-wing-flight-controller,STM32F405 + OSD + Bluetooth (~6052 BDT),To Buy
+7,RadioMaster RP1 V2 2.4GHz ELRS Nano Receiver,Electronics,1,$25.50,$25.50,Daraz BD,https://www.daraz.com.bd/products/radiomaster-rp1-rp2-24ghz-expresslrs-elrs-nano-receiver-for-tx16s-zorro-tx12-elrs-version-i1582376282.html,2.4GHz CRSF UART2 receiver (~3070 BDT),To Buy
+8,HGLRC M100-5883 GPS + Compass Module,Electronics,1,$19.50,$19.50,Daraz BD,https://www.daraz.com.bd/products/hglrc-m100-5883-m10-module-with-compass-ceramic-antenna-on-board-led-indicators-21x21mm-for-rc-airplane-fpv-long-range-i1577680113.html,M10 GNSS + QMC5883L (~2200-2589 BDT),To Buy
+9,MG90S Metal Gear Micro Servo,Controls,2,$1.90,$3.80,Electronics.Com.BD,https://electronics.com.bd/mg90s-micro-metal-gear-servo,Left & right elevon servos (~225 BDT each),To Buy
+10,CADDX ANT Nano FPV Camera (19x19 Bracket),FPV Video,1,$19.00,$19.00,RC Shop BD,https://www.rcshopbd.com/product/caddx-ant-nano-fpv-camera/,Fits 15x15mm nose cutout (~2200 BDT),To Buy
+11,5.8GHz Analog VTX + RHCP Lollipop Antenna,FPV Video,1,$28.00,$28.00,RC Shop BD,https://www.rcshopbd.com/product/sparkhobby-nice-2w-64ch-5-8g-vtx-for-fpv-drone/,Long-range 5.8GHz video transmitter (~2900+ BDT),To Buy
+12,3S 11.1V 4200mAh 25C LiPo Battery (XT60),Power,1,$31.00,$31.00,RC Shop BD,https://rcshopbd.com,High-endurance 3S pack (~3700 BDT; set 0.00 if owned),To Buy
+13,"Hardware & Linkages (M3x10 Screws, Pushrods, Servo Ext, XT60, Glue, Magnets)",Hardware,1,$8.00,$8.00,BDTronics / RC Shop,https://www.bdtronics.com/xt60-male-female-connectors-1-pair.html,"Motor screws, linkages, connectors & adhesives",To Buy
+14,PVC Control Horns (Homemade Heat-Flattened Sheet),Controls,2,$0.00,$0.00,Already Owned,N/A,Primary custom-cut 2.0mm PVC T-tab horns,Already Owned
+15,V-908 60W Adjustable Soldering Iron + Solder Wire,Tools,1,$5.20,$5.20,Electronics.Com.BD,https://electronics.com.bd/v-908-60w-adjustable-soldering-iron,Soldering FC pads & brass inserts (~620 BDT),To Buy
+16,iMAX B3 Pro 2S/3S LiPo Balance Charger,Power,1,$4.60,$4.60,Daraz BD,https://www.daraz.com.bd/tag/lipo-balance-charger-rc/,3S LiPo balance charger (~550 BDT; set 0.00 if owned),To Buy
+17,M3x5.7mm (OD 4.6mm) Brass Heat-Set Inserts (Pack of 6),Hardware,6,$0.12,$0.72,BDTronics,https://www.bdtronics.com/m3-brass-nut-insert-hot-melt-knurled-thread-heat-embedment-copper-nuts-embed-pressed-fit-for-3d-printed-case.html,Threaded inserts for 4.0mm motor firewall holes (~11 BDT each),To Buy
+18,Nylon Pinned Control Surface Hinges (20x38mm),Controls,6,$0.30,$1.80,RadioGearBD,https://radiogearbd.com/product/nylon-hinge-for-rc-plane-fixed-wing-uav-2038mm,3 hinges per elevon (~35 BDT each),To Buy
+19,Nylon Control Horns with Clevises (Backup Set),Controls,1,$0.50,$0.50,RC Shop BD,https://www.rcshopbd.com/product/control-horns-with-clevis/,Backup horns if homemade PVC horns fail (~30 BDT),To Buy
+,TOTAL,,33,,$292.12,,,,
