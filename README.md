@@ -60,6 +60,3 @@ See [bom.csv](bom.csv) for the full list of components, purchase links, and tota
 ## Safety & Airspace Compliance
 
 All test flights will be conducted safely in open rural areas away from people, buildings, and airports, following local Civil Aviation Authority of Bangladesh (CAAB) drone regulations.
-
-See bom.csv for the full list of components, purchase links, and total estimated build cost ($292.12 USD).
-
