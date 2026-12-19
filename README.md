@@ -63,4 +63,3 @@ All test flights will be conducted safely in open rural areas away from people, 
 
 See bom.csv for the full list of components, purchase links, and total estimated build cost ($292.12 USD).
 
-Safety & Airspace Compliance
